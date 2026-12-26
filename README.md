@@ -29,3 +29,11 @@ The Student Management System is a menu-driven Python application developed to m
 
 ## Project Status
 Beginner-level learning project.
+
+## Screenshots
+
+### Main Menu
+![Main Menu](Screenshot 2026-12-23 202804.png)
+
+### Student Management
+![Student Management](screenshot 2026-12-23 203530.png)
