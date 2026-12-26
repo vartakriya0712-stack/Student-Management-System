@@ -36,4 +36,4 @@ Beginner-level learning project.
 ![Main Menu](Screenshot 2026-12-23 202804.png)
 
 ### Student Management
-![Student Management](screenshot 2026-12-23 203530.png)
+![Student Management](Screenshot 2026-12-23 203530.png)
